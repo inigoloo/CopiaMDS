@@ -1,0 +1,17 @@
+{
+  "name": "mds-2",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-02",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "mds-edits-2",
+      "database_id": "6553e849-6494-4ba4-b2d7-599872624208"
+    }
+  ]
+}
